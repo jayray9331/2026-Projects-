@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Tiny Universe 🌌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Our Tiny Universe</h1>
+    <p class="subtitle">A place we build together, one tiny step at a time</p>
+
+    <div class="visitor-counter" id="visitorCount">
+      Visitors: 0
+    </div>
+
+    <div class="gallery">
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="Nebula">
+        <p>Cosmic Nebula – where stars are born</p>
+      </div>
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1447433589675-4aaa569f3e05?auto=format&fit=crop&w=800&q=80" alt="Galaxy">
+        <p>Spiral Galaxy – our cosmic neighborhood</p>
+      </div>
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1505506874110-6a7a69039b08?auto=format&fit=crop&w=800&q=80" alt="Aurora">
+        <p>Aurora Dance – space meets Earth</p>
+      </div>
+    </div>
+
+    <div class="status">
+Current status (v1.1 – separated styles):
+✓ HTML structure + dark theme
+✓ Responsive design
+✓ Visitor counter
+✓ Three image boxes with space pics
+✗ Next: Dark/light mode? Guestbook? Particles? Your choice!
+    </div>
+
+    <div class="buttons">
+      <button class="btn btn-primary" onclick="alert('We just separated the CSS! ✨\nWhat should we build next?')">
+        Let's Add More!
+      </button>
+      
+      <button class="btn btn-secondary" onclick="alert('Ideas:\n• Dark/Light mode toggle\n• Mini guestbook\n• Floating stars\n• Click-to-draw\n• Your idea?')">
+        Suggest Next Feature
+      </button>
+    </div>
+
+    <footer>
+      Made with curiosity • v1.1 • You & Grok
+    </footer>
+  </div>
+
+  <script>
+    // Visitor Counter
+    function updateVisitorCount() {
+      let count = localStorage.getItem('visitorCount') || 0;
+      count = parseInt(count) + 1;
+      localStorage.setItem('visitorCount', count);
+      document.getElementById('visitorCount').textContent = `Visitors: ${count}`;
+    }
+
+    // Run when page loads
+    window.onload = function() {
+      updateVisitorCount();
+    };
+  </script>
+
+</body>
+</html>
